@@ -4,7 +4,7 @@ lang: en
 email_user: nicolas.dahan
 email_domain: inria.fr
 
-defended: false
+defended: true
 status: On the job market.
 
 bio_affiliation: >-
@@ -13,7 +13,7 @@ bio_affiliation: >-
   <a href="https://rbawden.github.io/">Rachel Bawden</a> and <a href="https://fyvo.github.io/">François Yvon</a>.
 bio_before_phd: Before the PhD, I was a research intern at Criteo AI Lab and LightOn, then a machine learning engineer at Voodoo.
 personal: "When I’m not evaluating translations, I do design and screen print on textiles: T-shirts and whatever else will take the ink."
-description: PhD candidate in machine translation at Inria Paris and Sorbonne Université. Automatic evaluation of the machine translation of scientific documents.
+description: PhD in machine translation at Inria Paris and Sorbonne Université, defended on 30 November 2026. Automatic evaluation of the machine translation of scientific documents.
 
 photo:
   focal: 50% 22%
@@ -30,7 +30,7 @@ orcid: ""
 thesis:
   title_en: Automatic Evaluation of the Machine Translation of Scientific Documents
   title_fr: Évaluation automatique de la traduction automatique de documents scientifiques
-  date: ""
+  date: 30 November 2026
   place: ""
   time: ""
   pdf_url: ""
@@ -41,6 +41,12 @@ thesis:
   supervisors:
     - { name: Rachel Bawden, title: "Chargée de recherche, Inria", url: "https://rbawden.github.io/" }
     - { name: François Yvon, title: "Directeur de recherche, CNRS", url: "https://fyvo.github.io/" }
+  jury:
+    - { name: Andrei Popescu-Belis, title: "Professeur, HEIG-VD et EPFL", role: Rapporteur }
+    - { name: Philippe Langlais, title: "Professeur titulaire, Université de Montréal", role: Rapporteur }
+    - { name: Aurélie Névéol, title: "Directrice de recherche, CNRS", role: Examinatrice }
+    - { name: Matt Post, title: "Principal Researcher, Microsoft", role: Examinateur }
+    - { name: Vassilina Nikoulina, title: "Senior Research Scientist, NAVER LABS Europe", role: Examinatrice }
   contributions:
     - { key: dahan-2026-metadoceval, text: "tests eight widely used metrics on controlled errors of coherence and cohesion." }
     - { key: dahan-2026-variation, text: "studies what count-based evaluation captures on scientific translations." }

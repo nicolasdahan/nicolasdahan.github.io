@@ -1,3 +1,4 @@
+- { date: "2026-11-30", type: defence, text: "Defended my PhD thesis." }
 - { date: "2026-10-28", type: poster, key: dahan-2026-termjudge, text: "at WMT 2026 in Budapest: poster 159 and boaster talk." }
 - { date: "2026-08", type: paper, key: dahan-2026-variation, text: "at AMTA 2026 in Québec City." }
 - { date: "2026-06", type: paper, key: dahan-2026-metadoceval, text: "at EAMT 2026 in Tilburg." }

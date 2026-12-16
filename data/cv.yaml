@@ -1,11 +1,11 @@
-headline: PhD candidate in Natural Language Processing, Inria Paris and Sorbonne Université
+headline: PhD in Natural Language Processing, Inria Paris and Sorbonne Université
 place: Paris, France
 summary: >-
   NLP researcher working on the evaluation of machine translation and LLM outputs beyond the sentence: document-level
   metrics, meta-evaluation, terminology, and LLM-as-a-judge.
 research:
   - title: PhD in Computer Science, Sorbonne Université
-    dates: October 2023 to now
+    dates: October 2023 to November 2026
     where: Inria Paris (ALMAnaCH team) and ISIR at Sorbonne Université (MLIA team)
     detail: Supervised by Rachel Bawden and François Yvon. ANR project MaTOS.
     items:
@@ -22,11 +22,11 @@ education:
   - { title: BSc in Mathematics and Economics, org: Université Paris 1 Panthéon-Sorbonne, dates: "2014 to 2018", detail: "First Class Honours. Followed by the first year of an MSc in Applied Mathematics." }
 languages: French (native), English (full professional proficiency)
 bio_50: >-
-  Nicolas Dahan is a PhD candidate in machine translation at Inria Paris (ALMAnaCH team) and ISIR, Sorbonne Université
+  Nicolas Dahan was a PhD candidate in machine translation at Inria Paris (ALMAnaCH team) and ISIR, Sorbonne Université
   (MLIA team), supervised by Rachel Bawden and François Yvon. The thesis tests the metrics used to evaluate translated
   scientific documents and introduces TermJudge, a document-level terminology metric. Currently on the job market.
 bio_100: >-
-  Nicolas Dahan is a PhD candidate in machine translation at Inria Paris (ALMAnaCH team) and ISIR, Sorbonne Université
+  Nicolas Dahan was a PhD candidate in machine translation at Inria Paris (ALMAnaCH team) and ISIR, Sorbonne Université
   (MLIA team), supervised by Rachel Bawden and François Yvon. The thesis, on the automatic evaluation of the machine
   translation of scientific documents, tests the metrics in use with MetaDocEval and introduces TermJudge, a
   document-level terminology metric that judges each mismatch with an LLM judge instead of counting it. These papers
