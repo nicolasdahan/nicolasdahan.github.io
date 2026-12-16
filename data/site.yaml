@@ -39,14 +39,14 @@ thesis:
   doctoral_school: École Doctorale Informatique, Télécommunications et Électronique de Paris (ED 130, EDITE)
   funding: ANR MaTOS (ANR-22-CE23-0033), Machine Translation for Open Science
   supervisors:
-    - { name: Rachel Bawden, title: "Chargée de recherche, Inria", url: "https://rbawden.github.io/" }
-    - { name: François Yvon, title: "Directeur de recherche, CNRS", url: "https://fyvo.github.io/" }
+    - { name: Rachel Bawden, title: "Researcher, Inria", url: "https://rbawden.github.io/" }
+    - { name: François Yvon, title: "Senior Researcher, CNRS", url: "https://fyvo.github.io/" }
   jury:
-    - { name: Andrei Popescu-Belis, title: "Professeur, HEIG-VD et EPFL", role: Rapporteur }
-    - { name: Philippe Langlais, title: "Professeur titulaire, Université de Montréal", role: Rapporteur }
-    - { name: Aurélie Névéol, title: "Directrice de recherche, CNRS", role: Examinatrice }
-    - { name: Matt Post, title: "Principal Researcher, Microsoft", role: Examinateur }
-    - { name: Vassilina Nikoulina, title: "Senior Research Scientist, NAVER LABS Europe", role: Examinatrice }
+    - { name: Andrei Popescu-Belis, title: "Professor, HEIG-VD (HES-SO), and Senior Lecturer, EPFL", role: Reviewer }
+    - { name: Philippe Langlais, title: "Full Professor, Université de Montréal", role: Reviewer }
+    - { name: Aurélie Névéol, title: "Senior Researcher, CNRS", role: Examiner }
+    - { name: Matt Post, title: "Principal Researcher, Microsoft", role: Examiner }
+    - { name: Vassilina Nikoulina, title: "Senior Research Scientist, NAVER LABS Europe", role: Examiner }
   contributions:
     - { key: dahan-2026-metadoceval, text: "tests eight widely used metrics on controlled errors of coherence and cohesion." }
     - { key: dahan-2026-variation, text: "studies what count-based evaluation captures on scientific translations." }
